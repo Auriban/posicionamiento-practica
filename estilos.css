@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box ;
+}
+
+.container{
+    max-width: 1920px;
+    margin: 0px auto;
+}
+
+html{ 
+    scroll-behavior: smooth; 
+} 
+
+img{
+    width: 100%;
+}
+
+
+h1{
+    font-family: "Hubot Sans", sans-serif;
+    font-size: rem;
+    color: rgb(0, 0, 0);
+
+}
+
+h2{
+    font-family: "Hubot Sans", sans-serif;
+    font-size: 2rem;
+    color: black;
+}
+
+p{
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+}
+
+header{
+    padding: 80px 30px;
+
+}
+
+nav ul{
+    list-style: none; /* quitar los puntos */
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 0px;
+}
+
+nav ul a{
+    padding: 10px 20px;
+    font-family: "Montserrat", sans-serif;
+    color: rgb(0, 0, 0);
+}
+
+
+a{
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    color: black;
+    cursor: pointer;
+}
+
+footer{
+    background-color: #3F5857;
+    padding: 50px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+
+.m {
+  position: relative; 
+
+}
+
+
+aside {
+  position: absolute;  
+  top: 0;              
+  right: 0;            
+  width: 30%;
+  height: 100%;
+  background-color: #9BC28F;
+  padding: 20px;
+}
+
+
+.menu-adherido {
+    position: sticky;
+    top: 0;
+    background-color: rgba(255, 140, 0, 0.69);
+    padding: 5px;
+    z-index: 100;
+    }
+
+.w90{
+    width: 50%;
+
+}
+
+.p20{
+    padding: 30px;
+}
+
+.mb100{
+    margin-bottom: 100px;
+}
+
+.pb50{
+    padding-bottom: 50px;
+}
+
